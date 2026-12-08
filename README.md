@@ -5,7 +5,7 @@
 MUDSがくぶせーﾃﾞｽ  
 AIっておもしろいね
 
-[X / Twitter](https://x.com/Cocoa_at_jp)　[個人サイト？](cocoa-at.jp)
+[X / Twitter](https://x.com/Cocoa_at_jp)　[個人サイト？](https://cocoa-at.jp)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/coco4atJP/coco4atJP/main/assets/snake/snake-dark.svg" />
